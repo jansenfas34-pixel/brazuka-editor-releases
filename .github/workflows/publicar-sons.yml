@@ -1,0 +1,26 @@
+name: Publicar sons
+# Copia os arquivos da pasta audio/ para a release audio-v1,
+# que é o primeiro lugar onde o Brazuka Creator procura cada som.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["audio/**"]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar para a release audio-v1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release view audio-v1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create audio-v1 --repo "$GITHUB_REPOSITORY" --title "Sons e músicas" --latest=false \
+              --notes "Biblioteca de sons do Brazuka Creator: efeitos e músicas CC0 (domínio público). Lista completa e créditos em audio/CREDITOS.md."
+          cd audio
+          gh release upload audio-v1 *.ogg manifest.json --repo "$GITHUB_REPOSITORY" --clobber
+          gh release view audio-v1 --repo "$GITHUB_REPOSITORY"
