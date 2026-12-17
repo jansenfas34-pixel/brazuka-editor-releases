@@ -11,7 +11,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/air-whoosh",
       "author": "pyranostudios",
-      "sha256": "6ba7ecbe601d377cf62314b63174253a4ee5e2aee726f77e5b613abef2701594"
+      "sha256": "6ba7ecbe601d377cf62314b63174253a4ee5e2aee726f77e5b613abef2701594",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "whoosh-bright-swipe",
@@ -23,7 +29,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "55094df1f775215479e4a825ff91ba197292ca5b5a602fd5bb8ebb0baff5dce1"
+      "sha256": "55094df1f775215479e4a825ff91ba197292ca5b5a602fd5bb8ebb0baff5dce1",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "whoosh-deep-long",
@@ -35,19 +47,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "bf3cea3a0cfaeed31f695c87fe5c85915daeee7e88e3d63c7846c1b7fb221298"
-    },
-    {
-      "id": "whoosh-erase",
-      "name": "Quick airy whoosh",
-      "category": "Whoosh",
-      "file": "whoosh-erase.ogg",
-      "duration": 1.2,
-      "bytes": 13642,
-      "license": "CC0-1.0",
-      "source": "https://opengameart.org/content/erase-escape",
-      "author": "Fupi",
-      "sha256": "cc7a932e0db5888419ff51191fc1ef7f6aa3c1b8451fe260dbb079b6ec60f83c"
+      "sha256": "bf3cea3a0cfaeed31f695c87fe5c85915daeee7e88e3d63c7846c1b7fb221298",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "whoosh-fast-swish",
@@ -59,7 +65,31 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "a3739658d926615417dec43c8e3e8616e84686cc67cbaae075c66e191ecbf024"
+      "sha256": "a3739658d926615417dec43c8e3e8616e84686cc67cbaae075c66e191ecbf024",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
+    },
+    {
+      "id": "whoosh-erase",
+      "name": "Quick airy whoosh",
+      "category": "Whoosh",
+      "file": "whoosh-erase.ogg",
+      "duration": 1.2,
+      "bytes": 13642,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/erase-escape",
+      "author": "Fupi",
+      "sha256": "cc7a932e0db5888419ff51191fc1ef7f6aa3c1b8451fe260dbb079b6ec60f83c",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "whoosh-soft-short",
@@ -71,7 +101,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "4b5b71911b19be993ebe856470107850313421d430428c445243f3fe1d3a5bed"
+      "sha256": "4b5b71911b19be993ebe856470107850313421d430428c445243f3fe1d3a5bed",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "whoosh-wind-loop",
@@ -83,7 +119,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/wind-whoosh-loop",
       "author": "SketchMan3",
-      "sha256": "d3ac0428653a8a81124fe67b9468746771d0ea85d449e2d4ea0bb91f95343c87"
+      "sha256": "d3ac0428653a8a81124fe67b9468746771d0ea85d449e2d4ea0bb91f95343c87",
+      "tags": [
+        "transicao",
+        "transição",
+        "passagem",
+        "swoosh"
+      ]
     },
     {
       "id": "impact-cinematic-boom",
@@ -95,7 +137,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "cd7520c09d5a0d8c03bbb4e428974062feffc616713dbd577888573a3d6cf93e"
+      "sha256": "cd7520c09d5a0d8c03bbb4e428974062feffc616713dbd577888573a3d6cf93e",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
     },
     {
       "id": "impact-crunchy-snare",
@@ -107,7 +155,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/an-interesting-snare-drum-sound",
       "author": "Spring Spring",
-      "sha256": "9bf03c129e9d335daa1e21743ab3af88956ca6831abebbfc9d2772fd4606e541"
+      "sha256": "9bf03c129e9d335daa1e21743ab3af88956ca6831abebbfc9d2772fd4606e541",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
     },
     {
       "id": "impact-deep-horn-hit",
@@ -119,7 +173,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/their-coming-generic-horn-sound",
       "author": "StumpyStrust",
-      "sha256": "3b5a972dbd13c5d36fb92e3847187cafc6dcf7094d02927c1de23ac32aad9bcb"
+      "sha256": "3b5a972dbd13c5d36fb92e3847187cafc6dcf7094d02927c1de23ac32aad9bcb",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
     },
     {
       "id": "impact-distant-explosion",
@@ -131,55 +191,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/muffled-distant-explosion",
       "author": "NenadSimic",
-      "sha256": "fbc59a881f301ee7897fcfc45d8c8989626363d4904df7219903b2bd7fb1662c"
-    },
-    {
-      "id": "impact-metal-thud",
-      "name": "Metal thud",
-      "category": "Impact",
-      "file": "impact-metal-thud.ogg",
-      "duration": 0.58,
-      "bytes": 13629,
-      "license": "CC0-1.0",
-      "source": "https://opengameart.org/content/metal-impact-sounds",
-      "author": "BMacZero",
-      "sha256": "127b57bbcc88efb8c21ab0964282e6fc3f88adef4143fb72332b608158f0d6c9"
-    },
-    {
-      "id": "impact-punch",
-      "name": "Punch hit",
-      "category": "Impact",
-      "file": "impact-punch.ogg",
-      "duration": 0.35,
-      "bytes": 11013,
-      "license": "CC0-1.0",
-      "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
-      "author": "Brazuka Creator (synthesised)",
-      "sha256": "7290a30665adecc756faa79a07001335285397c248d80dc785b004ee9ac75cb5"
-    },
-    {
-      "id": "impact-rock-slide",
-      "name": "Rock slide",
-      "category": "Impact",
-      "file": "impact-rock-slide.ogg",
-      "duration": 3.91,
-      "bytes": 57957,
-      "license": "CC0-1.0",
-      "source": "https://opengameart.org/content/cave-in",
-      "author": "StarNinjas",
-      "sha256": "5b782ad2c24016bdda9b7a943c5043b8190bee6b0109bcdc3169d3d11d841911"
-    },
-    {
-      "id": "impact-sub-drop",
-      "name": "Sub drop",
-      "category": "Impact",
-      "file": "impact-sub-drop.ogg",
-      "duration": 2.5,
-      "bytes": 18263,
-      "license": "CC0-1.0",
-      "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
-      "author": "Brazuka Creator (synthesised)",
-      "sha256": "5027e2feea5a1a144a12e5a127017b1822f83d487ac4339e3192f481d4d108a2"
+      "sha256": "fbc59a881f301ee7897fcfc45d8c8989626363d4904df7219903b2bd7fb1662c",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
     },
     {
       "id": "impact-tree-fall",
@@ -191,7 +209,85 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/tree-chop-fall-thud",
       "author": "kheetor",
-      "sha256": "e9f60c045b173b0aa33fe0d14363a3b782d9b8fb898631dcd37a3c6808630ccd"
+      "sha256": "e9f60c045b173b0aa33fe0d14363a3b782d9b8fb898631dcd37a3c6808630ccd",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
+    },
+    {
+      "id": "impact-metal-thud",
+      "name": "Metal thud",
+      "category": "Impact",
+      "file": "impact-metal-thud.ogg",
+      "duration": 0.58,
+      "bytes": 13629,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/metal-impact-sounds",
+      "author": "BMacZero",
+      "sha256": "127b57bbcc88efb8c21ab0964282e6fc3f88adef4143fb72332b608158f0d6c9",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
+    },
+    {
+      "id": "impact-punch",
+      "name": "Punch hit",
+      "category": "Impact",
+      "file": "impact-punch.ogg",
+      "duration": 0.35,
+      "bytes": 11013,
+      "license": "CC0-1.0",
+      "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
+      "author": "Brazuka Creator (synthesised)",
+      "sha256": "7290a30665adecc756faa79a07001335285397c248d80dc785b004ee9ac75cb5",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
+    },
+    {
+      "id": "impact-rock-slide",
+      "name": "Rock slide",
+      "category": "Impact",
+      "file": "impact-rock-slide.ogg",
+      "duration": 3.91,
+      "bytes": 57957,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/cave-in",
+      "author": "StarNinjas",
+      "sha256": "5b782ad2c24016bdda9b7a943c5043b8190bee6b0109bcdc3169d3d11d841911",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
+    },
+    {
+      "id": "impact-sub-drop",
+      "name": "Sub drop",
+      "category": "Impact",
+      "file": "impact-sub-drop.ogg",
+      "duration": 2.5,
+      "bytes": 18263,
+      "license": "CC0-1.0",
+      "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
+      "author": "Brazuka Creator (synthesised)",
+      "sha256": "5027e2feea5a1a144a12e5a127017b1822f83d487ac4339e3192f481d4d108a2",
+      "tags": [
+        "impacto",
+        "batida",
+        "boom",
+        "pancada"
+      ]
     },
     {
       "id": "riser-long-8s",
@@ -203,7 +299,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "0cb67315c2d5d9a33847b14529ef78530620b573e30bf92a223e91a831367319"
+      "sha256": "0cb67315c2d5d9a33847b14529ef78530620b573e30bf92a223e91a831367319",
+      "tags": [
+        "subida",
+        "tensao",
+        "tensão",
+        "suspense"
+      ]
     },
     {
       "id": "riser-power-up",
@@ -215,7 +317,13 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/power-up-sound-effects",
       "author": "Spring Spring",
-      "sha256": "3d82874a0ab68d40fc166394cd7a7fcc0f15565c39e2d4ebd25b348ab3200cb7"
+      "sha256": "3d82874a0ab68d40fc166394cd7a7fcc0f15565c39e2d4ebd25b348ab3200cb7",
+      "tags": [
+        "subida",
+        "tensao",
+        "tensão",
+        "suspense"
+      ]
     },
     {
       "id": "riser-reverse-swell",
@@ -227,7 +335,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "d9ccc337c9705ca0e8fb9610d10c9b50aeddbc9ee10f26d18f0d9f8f51a0bf22"
+      "sha256": "d9ccc337c9705ca0e8fb9610d10c9b50aeddbc9ee10f26d18f0d9f8f51a0bf22",
+      "tags": [
+        "subida",
+        "tensao",
+        "tensão",
+        "suspense"
+      ]
     },
     {
       "id": "riser-short-2s",
@@ -239,7 +353,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "6cad475284a48a6ff81920f0b14570efb3d904e1f22e4f21d4ca729404bcd4fa"
+      "sha256": "6cad475284a48a6ff81920f0b14570efb3d904e1f22e4f21d4ca729404bcd4fa",
+      "tags": [
+        "subida",
+        "tensao",
+        "tensão",
+        "suspense"
+      ]
     },
     {
       "id": "riser-tension-4s",
@@ -251,7 +371,13 @@
       "license": "CC0-1.0",
       "source": "https://github.com/jansenfas34-pixel/brazuka-editor-releases/tree/main/audio",
       "author": "Brazuka Creator (synthesised)",
-      "sha256": "dc3167e43e7b7161cc55d96ee22f81f9906c999180a150a7a80c754f864bfcca"
+      "sha256": "dc3167e43e7b7161cc55d96ee22f81f9906c999180a150a7a80c754f864bfcca",
+      "tags": [
+        "subida",
+        "tensao",
+        "tensão",
+        "suspense"
+      ]
     },
     {
       "id": "ambience-birds",
@@ -263,7 +389,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/ambient-bird-sounds",
       "author": "isaiah658",
-      "sha256": "4fb9c2f6930eea7e74f394ea5d936f777ae2e434a96f418c2a9c040ce5c14317"
+      "sha256": "4fb9c2f6930eea7e74f394ea5d936f777ae2e434a96f418c2a9c040ce5c14317",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-crickets-night",
@@ -275,7 +406,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/crickets-ambient-noise-loopable",
       "author": "Wolfgang_",
-      "sha256": "577771dc4bc0fb2871d629c636cc890e11e0c59bf7eb52e3a06f3f5d9a3ca7c8"
+      "sha256": "577771dc4bc0fb2871d629c636cc890e11e0c59bf7eb52e3a06f3f5d9a3ca7c8",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-dripping-water",
@@ -287,7 +423,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/dripping-water-loop",
       "author": "Independent.nu",
-      "sha256": "55149b8f051553c63ba05f41c9f503719a38dfb0eabfbe58006f5b24946d352c"
+      "sha256": "55149b8f051553c63ba05f41c9f503719a38dfb0eabfbe58006f5b24946d352c",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-forest",
@@ -299,7 +440,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/forest-ambience",
       "author": "TinyWorlds",
-      "sha256": "9b3ad0515a1ef1283de66cb86d232d45e3793120892c9ed2b0db4e0486f6c1d9"
+      "sha256": "9b3ad0515a1ef1283de66cb86d232d45e3793120892c9ed2b0db4e0486f6c1d9",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-morning",
@@ -311,19 +457,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/amb-morning-sounds-perfect-loop",
       "author": "Kresiek The Furry",
-      "sha256": "edf0d59e8c64d9f36251e2dcaa78b4d8cead4bb77b1f1ec3b7599f278a3b519f"
-    },
-    {
-      "id": "ambience-rain",
-      "name": "Steady rain",
-      "category": "Ambience",
-      "file": "ambience-rain.ogg",
-      "duration": 60.0,
-      "bytes": 999507,
-      "license": "CC0-1.0",
-      "source": "https://opengameart.org/content/rain-ambient-not-loopable-2-versions-available",
-      "author": "OveMelaa",
-      "sha256": "01fc63788a85c5c694cec8c91012388bb9062745f7b40e9cfdea0cc2ffd631ae"
+      "sha256": "edf0d59e8c64d9f36251e2dcaa78b4d8cead4bb77b1f1ec3b7599f278a3b519f",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-rain-gutter",
@@ -335,7 +474,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/rain-gutter-loop",
       "author": "Ogrebane",
-      "sha256": "0022fba55c87298be96bd037aa3dec55033aae764aae282c020eff5daa5b70be"
+      "sha256": "0022fba55c87298be96bd037aa3dec55033aae764aae282c020eff5daa5b70be",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-scifi-city",
@@ -347,7 +491,12 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/scifi-city-ambient-loop",
       "author": "TinyWorlds",
-      "sha256": "5c74a0b62cc145616b8266d4a206f2eea13caecab07a9add968c780e25f73f5b"
+      "sha256": "5c74a0b62cc145616b8266d4a206f2eea13caecab07a9add968c780e25f73f5b",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-space-wind",
@@ -359,7 +508,29 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/space-winds",
       "author": "aquinn",
-      "sha256": "d3e0f1a19baaaaa3207c06852c8fc4cbbafcc18f31ea1e1721fe488197079105"
+      "sha256": "d3e0f1a19baaaaa3207c06852c8fc4cbbafcc18f31ea1e1721fe488197079105",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
+    },
+    {
+      "id": "ambience-rain",
+      "name": "Steady rain",
+      "category": "Ambience",
+      "file": "ambience-rain.ogg",
+      "duration": 60.0,
+      "bytes": 999507,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/rain-ambient-not-loopable-2-versions-available",
+      "author": "OveMelaa",
+      "sha256": "01fc63788a85c5c694cec8c91012388bb9062745f7b40e9cfdea0cc2ffd631ae",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
     },
     {
       "id": "ambience-storm",
@@ -371,7 +542,38 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/storm-siren",
       "author": "TinyWorlds",
-      "sha256": "c3bfb34a04ae699b09f99d87e06e576f1588b613f1f2a014943e321ec3fa30e4"
+      "sha256": "c3bfb34a04ae699b09f99d87e06e576f1588b613f1f2a014943e321ec3fa30e4",
+      "tags": [
+        "ambiente",
+        "natureza",
+        "fundo"
+      ]
+    },
+    {
+      "id": "calm-calm-ambient-3",
+      "name": "Calm: Ambient 3 (Lifewave)",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-calm-ambient-3.ogg",
+      "duration": 153.2,
+      "bytes": 1918859,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/calm-ambient-3-lifewave-2k",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "ambient",
+        "relax",
+        "calming",
+        "piano",
+        "relaxing",
+        "soothe"
+      ],
+      "sha256": "e3a9d33160292c241e509fc94bd7bd6846d941cecb057180c66839256cb30baa"
     },
     {
       "id": "calm-ambient-synthwave",
@@ -383,7 +585,67 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/calm-ambient-2-synthwave-15k",
       "author": "cynicmusic",
-      "sha256": "56dc971afcd7a3c68a987eca5f265f63cc8e9457d55c69a82689b87e0a6f5922"
+      "sha256": "56dc971afcd7a3c68a987eca5f265f63cc8e9457d55c69a82689b87e0a6f5922",
+      "style": "Calm",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa"
+      ]
+    },
+    {
+      "id": "calm-bossa-nova",
+      "name": "Calm: Bossa Nova",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-bossa-nova.ogg",
+      "duration": 59.6,
+      "bytes": 788896,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bossa-nova",
+      "author": "Joth",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "curta",
+        "loop",
+        "jazz",
+        "calm",
+        "elevator",
+        "bossa nova",
+        "129bpm"
+      ],
+      "sha256": "120ad3edb0331751af790d690be83424af50e698244f85d281095959e97b3981"
+    },
+    {
+      "id": "calm-chill-lofi-inspired",
+      "name": "Calm: Chill lofi inspired",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-chill-lofi-inspired.ogg",
+      "duration": 112.1,
+      "bytes": 1634874,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/chill-lofi-inspired",
+      "author": "omfgdude",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "media",
+        "chill",
+        "lofi",
+        "jazzy",
+        "piano",
+        "drums",
+        "arrangement"
+      ],
+      "sha256": "be2bd5f18c50d2be76e4cb28586fd4ba20848deed8a43201a92e87f8a51446c6"
     },
     {
       "id": "calm-contemplation",
@@ -395,7 +657,41 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/contemplation-0",
       "author": "Joth",
-      "sha256": "9225280188c94d669e062a33f8594984d009e9146f6cb8175bb673384e5596d4"
+      "sha256": "9225280188c94d669e062a33f8594984d009e9146f6cb8175bb673384e5596d4",
+      "style": "Calm",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "media"
+      ]
+    },
+    {
+      "id": "calm-crystal-cave-song18",
+      "name": "Calm: Crystal Cave (song18)",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-crystal-cave-song18.ogg",
+      "duration": 49.6,
+      "bytes": 496572,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/crystal-cave-song18",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "curta",
+        "ambient",
+        "mood",
+        "vgm",
+        "bells",
+        "arpeggios",
+        "puzzle"
+      ],
+      "sha256": "22a98e26cbd06574a9b3df586b02a258f93b83b12f16b5002b1627161edcb6d6"
     },
     {
       "id": "calm-etirwer-guitar",
@@ -407,7 +703,119 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/etirwer",
       "author": "Kistol",
-      "sha256": "14c29e0c5c70d109488487c06a8af5609f3247452bf0291102df5ac20ce60052"
+      "sha256": "14c29e0c5c70d109488487c06a8af5609f3247452bf0291102df5ac20ce60052",
+      "style": "Calm",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa"
+      ]
+    },
+    {
+      "id": "calm-fantasy-rising-moon",
+      "name": "Calm: Fantasy: Rising Moon",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-fantasy-rising-moon.ogg",
+      "duration": 180.0,
+      "bytes": 2422992,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/fantasy-rising-moon",
+      "author": "RandomMind",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "fantasy",
+        "moon",
+        "night",
+        "calm",
+        "wind",
+        "winter"
+      ],
+      "sha256": "9cb54254eced9fb348ac33dce35825b150f5cb7eaf07ce2e162f64814225daa2"
+    },
+    {
+      "id": "calm-forget-me-not",
+      "name": "Calm: Forget Me Not",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-forget-me-not.ogg",
+      "duration": 180.0,
+      "bytes": 2502128,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/forget-me-not",
+      "author": "Kistol",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "nostalgic",
+        "neoclassical",
+        "classical",
+        "piano",
+        "soft",
+        "relaxing"
+      ],
+      "sha256": "28ea6719de5975a162ea04540bc040bbcdde83f9f116126d0c924f8ff5b7b4fa"
+    },
+    {
+      "id": "calm-happy-lullaby-song17",
+      "name": "Calm: Happy Lullaby (song17)",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-happy-lullaby-song17.ogg",
+      "duration": 39.6,
+      "bytes": 442656,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/happy-lullaby-song17",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "curta",
+        "lullaby",
+        "happy",
+        "calm",
+        "relaxing",
+        "puzzle",
+        "bells"
+      ],
+      "sha256": "e39d03709b48aff650725bc88d6df24c6cac204a9daa28a4389b08fe664d4590"
+    },
+    {
+      "id": "calm-icy-realm-seven-and-eight",
+      "name": "Calm: Icy Realm - (Seven and Eight)",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-icy-realm-seven-and-eight.ogg",
+      "duration": 82.1,
+      "bytes": 1003870,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/icy-realm-seven-and-eight",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "media",
+        "icy",
+        "snow",
+        "peaceful",
+        "ambient",
+        "enchanting",
+        "discovery"
+      ],
+      "sha256": "0eac7a4d089699c51007019887ff5319f73cc3f02384dbb71c1353cde3b865f5"
     },
     {
       "id": "calm-ladada-guitar",
@@ -419,7 +827,169 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/ladada-guitar",
       "author": "Pro Sensory",
-      "sha256": "1b975e2d0bc1303a7167c1fb90a46ce3ae6423e1147946e0c21887128ee0bcf3"
+      "sha256": "1b975e2d0bc1303a7167c1fb90a46ce3ae6423e1147946e0c21887128ee0bcf3",
+      "style": "Calm",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa"
+      ]
+    },
+    {
+      "id": "calm-lofi-hip-hop",
+      "name": "Calm: lofi hip hop",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-lofi-hip-hop.ogg",
+      "duration": 149.9,
+      "bytes": 974913,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/lofi-hip-hop",
+      "author": "omfgdude",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "lofi",
+        "hiphop",
+        "chill",
+        "beats",
+        "relaxing"
+      ],
+      "sha256": "4612bcae89384fd28b5d44214d4ca21f2fd0e6b8ca5b94e3e13a492cf4aad5ba"
+    },
+    {
+      "id": "calm-medieval-king-s-feast",
+      "name": "Calm: Medieval: King's Feast",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-medieval-king-s-feast.ogg",
+      "duration": 129.0,
+      "bytes": 2060516,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/medieval-kings-feast",
+      "author": "RandomMind",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "medieval",
+        "fantasy",
+        "loop",
+        "market",
+        "tavern",
+        "inn"
+      ],
+      "sha256": "4e29a002f2717552773c4bcba3b43c39bf4c4b147187e7084dece48359a24e2e"
+    },
+    {
+      "id": "calm-medieval-the-bard-s-tale",
+      "name": "Calm: Medieval: The Bard's Tale",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-medieval-the-bard-s-tale.ogg",
+      "duration": 156.4,
+      "bytes": 2379514,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/medieval-the-bards-tale",
+      "author": "RandomMind",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "fantasy",
+        "rpg",
+        "mmorpg",
+        "loop",
+        "medieval",
+        "city"
+      ],
+      "sha256": "a54ea36d0b6792b415cb2e201d00a0be226070fe061cc5293377e6a3a99c61f9"
+    },
+    {
+      "id": "calm-medieval-the-old-tower-inn",
+      "name": "Calm: Medieval: The Old Tower Inn",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-medieval-the-old-tower-inn.ogg",
+      "duration": 104.8,
+      "bytes": 1617949,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/medieval-the-old-tower-inn",
+      "author": "RandomMind",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "media",
+        "medieval",
+        "loop",
+        "fantasy",
+        "castle",
+        "tavern",
+        "inn"
+      ],
+      "sha256": "f8eaa54e489fc23d33c0b0fb0d18479fb066860b115d4225a0c6222d490d1d46"
+    },
+    {
+      "id": "calm-menu-music",
+      "name": "Calm: Menu Music",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-menu-music.ogg",
+      "duration": 34.9,
+      "bytes": 546654,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/menu-music",
+      "author": "mrpoly",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "curta",
+        "menu",
+        "arcade",
+        "other",
+        "ambient",
+        "instrumental"
+      ],
+      "sha256": "728f7f90e44a8c675fd9a0bee5c83584338180ab385ffba9eb847203561da6fc"
+    },
+    {
+      "id": "calm-november-snow",
+      "name": "Calm: November Snow",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-november-snow.ogg",
+      "duration": 154.0,
+      "bytes": 2406879,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/november-snow",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "ambient",
+        "downtempo",
+        "slow",
+        "calm",
+        "relaxing",
+        "electronic"
+      ],
+      "sha256": "9ba3b890df2dfbec97178e4f7a8b045b31811d03db1eb98574fc7c9f1c9d5522"
     },
     {
       "id": "calm-piano-vaporware",
@@ -431,7 +1001,194 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/calm-piano-1-vaporware",
       "author": "cynicmusic",
-      "sha256": "9f129cb4215ef15deffbafd0a8674f7d764233538d1fc53ef4e90ac7f6ec70bd"
+      "sha256": "9f129cb4215ef15deffbafd0a8674f7d764233538d1fc53ef4e90ac7f6ec70bd",
+      "style": "Calm",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa"
+      ]
+    },
+    {
+      "id": "calm-sunset-plains",
+      "name": "Calm: Sunset Plains",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-sunset-plains.ogg",
+      "duration": 31.4,
+      "bytes": 428099,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/sunset-plains",
+      "author": "Yoiyami",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "curta",
+        "ambient",
+        "new age",
+        "acoustic guitar",
+        "field",
+        "landscape",
+        "peaceful"
+      ],
+      "sha256": "9bdba23381152e2f1f55cad2209b2d772945d7c706c2c0c41c7d2bc89cc50b73"
+    },
+    {
+      "id": "calm-town-theme-rpg",
+      "name": "Calm: Town Theme RPG",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-town-theme-rpg.ogg",
+      "duration": 97.4,
+      "bytes": 1394701,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/town-theme-rpg",
+      "author": "cynicmusic",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "media",
+        "rpg",
+        "town",
+        "calm",
+        "fantasy",
+        "home",
+        "cabin"
+      ],
+      "sha256": "0128248a996e2f7f0f815a377326f67a816d768bab8fbc568fbaa4989612faea"
+    },
+    {
+      "id": "calm-underwater-theme",
+      "name": "Calm: Underwater Theme",
+      "category": "Music",
+      "style": "Calm",
+      "file": "calm-underwater-theme.ogg",
+      "duration": 154.0,
+      "bytes": 2483211,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/underwater-theme",
+      "author": "CleytonKauffman",
+      "tags": [
+        "calma",
+        "relaxante",
+        "suave",
+        "fundo",
+        "longa",
+        "ambient",
+        "harp",
+        "mood",
+        "dx",
+        "vgm",
+        "airpad"
+      ],
+      "sha256": "948ed5955cc56eb834555d9afa65f4aa2d6abbd010cc8519e35b681e70d25e86"
+    },
+    {
+      "id": "catchy-bouncy-hamster-dancing-menu-music",
+      "name": "Catchy: Bouncy Hamster Dancing",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-bouncy-hamster-dancing-menu-music.ogg",
+      "duration": 33.5,
+      "bytes": 544684,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bouncy-hamster-dancing-menu-music",
+      "author": "cynicmusic",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta",
+        "catchy",
+        "infectious",
+        "menu"
+      ],
+      "sha256": "c0ff90bc54a0913df19cef2394013a2519c2010cb182b477bed91670e6c4718a"
+    },
+    {
+      "id": "catchy-catchy-swing",
+      "name": "Catchy: Catchy Swing",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-catchy-swing.ogg",
+      "duration": 60.0,
+      "bytes": 892346,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/catchy-swing",
+      "author": "Doge",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "swing",
+        "jazz",
+        "happy",
+        "catchy",
+        "saxophone",
+        "bass"
+      ],
+      "sha256": "e431ee55061e2c577c351179b4c53c99db11fa570815865a1e1d19a4f409f4b0"
+    },
+    {
+      "id": "catchy-funked-up",
+      "name": "Catchy: Funked Up",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-funked-up.ogg",
+      "duration": 66.3,
+      "bytes": 999409,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/funked-up",
+      "author": "Joth",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "loop",
+        "funk",
+        "rock",
+        "groove",
+        "groovy",
+        "guitar"
+      ],
+      "sha256": "298e1d66a5a67d17d7003949ae71004ba8413502f05a65039f06427aff616240"
+    },
+    {
+      "id": "catchy-funky-disco-beats-to-boogie-woogie-to",
+      "name": "Catchy: Funky Disco Beats",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-funky-disco-beats-to-boogie-woogie-to.ogg",
+      "duration": 133.1,
+      "bytes": 1878969,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/funky-disco-beats-to-boogiewoogie-to",
+      "author": "Fupi",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "disco",
+        "funk",
+        "funky",
+        "dance",
+        "electronic",
+        "party"
+      ],
+      "sha256": "c5792726a476aa7f33685f7dc83e97057914faf1ae68dd8befaa597ff6400528"
     },
     {
       "id": "catchy-funky-house",
@@ -443,7 +1200,37 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/funky-house",
       "author": "Of Far Different Nature",
-      "sha256": "e0a0faa50f7093fd5e315d932d78b3a137593d2cda721b1e3724e4989d55f5c7"
+      "sha256": "e0a0faa50f7093fd5e315d932d78b3a137593d2cda721b1e3724e4989d55f5c7",
+      "style": "Catchy",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media"
+      ]
+    },
+    {
+      "id": "catchy-green-hills",
+      "name": "Catchy: Green Hills",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-green-hills.ogg",
+      "duration": 104.1,
+      "bytes": 1774365,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/green-hills",
+      "author": "Igor Gundarev",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "platformer",
+        "happy"
+      ],
+      "sha256": "4dccb98a115c26975c8de9987fcd30dd450f9ac47f652cf0e9c277fb37d5df31"
     },
     {
       "id": "catchy-happy-clappy",
@@ -455,7 +1242,41 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/happy-clappy-loop",
       "author": "OwlishMedia",
-      "sha256": "275f452f8db09d1fee6c066fc89feaf9ee5296f7539304a7af91e03746438b3b"
+      "sha256": "275f452f8db09d1fee6c066fc89feaf9ee5296f7539304a7af91e03746438b3b",
+      "style": "Catchy",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta"
+      ]
+    },
+    {
+      "id": "catchy-happy-synths-loop-with-slight-christmas",
+      "name": "Catchy: Happy Synths",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-happy-synths-loop-with-slight-christmas.ogg",
+      "duration": 84.0,
+      "bytes": 1363392,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/happy-synths-loop-with-slight-christmas-feeling",
+      "author": "3xBlast",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "winter",
+        "upbeat",
+        "synths",
+        "loop",
+        "bell",
+        "bells"
+      ],
+      "sha256": "f6e67ee90436be57eb3753b83010847c22670c28e7025527926fc37991634532"
     },
     {
       "id": "catchy-hella-bumps",
@@ -467,7 +1288,188 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/hella-bumps-menu-music",
       "author": "cynicmusic",
-      "sha256": "2006ef5c0c5d41ee5305ff2696f5859025135b7636e15cb5205c50be83945d59"
+      "sha256": "2006ef5c0c5d41ee5305ff2696f5859025135b7636e15cb5205c50be83945d59",
+      "style": "Catchy",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta"
+      ]
+    },
+    {
+      "id": "catchy-jazzy-blues",
+      "name": "Catchy: Jazzy blues",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-jazzy-blues.ogg",
+      "duration": 52.6,
+      "bytes": 716714,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/jazzy-blues",
+      "author": "LushoGames",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta",
+        "jazz",
+        "main menu",
+        "funk",
+        "blues"
+      ],
+      "sha256": "e74372dcb2ac6ad039abedb40802484c55b149f5d55d9093b71d8c266a13d2ae"
+    },
+    {
+      "id": "catchy-medieval-minstrel-dance",
+      "name": "Catchy: Medieval: Minstrel Dance",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-medieval-minstrel-dance.ogg",
+      "duration": 138.6,
+      "bytes": 2090536,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/medieval-minstrel-dance",
+      "author": "RandomMind",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "medieval",
+        "fantasy",
+        "dance",
+        "king",
+        "feast",
+        "major"
+      ],
+      "sha256": "5d994f5b8c2e04564b7563d7b920360db2b5787950e9f8fcde9ca2727627ba72"
+    },
+    {
+      "id": "catchy-megasong",
+      "name": "Catchy: Megasong",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-megasong.ogg",
+      "duration": 180.0,
+      "bytes": 2914357,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/megasong",
+      "author": "Emma_MA",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "heavy metal",
+        "hard rock",
+        "energetic",
+        "electric guitar"
+      ],
+      "sha256": "c0fa99e844958b8005a0a6b15e06328a14fbec436687ecb0f8617370887c74f2"
+    },
+    {
+      "id": "catchy-pandemia",
+      "name": "Catchy: Pandemia",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-pandemia.ogg",
+      "duration": 27.2,
+      "bytes": 423184,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/pandemia",
+      "author": "nene",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta",
+        "pandemia",
+        "orchestral",
+        "symphonic",
+        "metal",
+        "rock",
+        "pop"
+      ],
+      "sha256": "b085373b64624cd94c4e6a6e9c56d78a3273694cd5b15380265216a16e2b4e7b"
+    },
+    {
+      "id": "catchy-raspberry-jam",
+      "name": "Catchy: Raspberry Jam",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-raspberry-jam.ogg",
+      "duration": 174.6,
+      "bytes": 2479861,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/raspberry-jam",
+      "author": "congusbongus",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "funk",
+        "funky",
+        "milkytracker"
+      ],
+      "sha256": "c14d306f9f3509c0bdd97d6b1438bc7ad86089bd8dfdf0c996f7b13365a68ab6"
+    },
+    {
+      "id": "catchy-red-heels-piano-ver",
+      "name": "Catchy: Red Heels (piano ver)",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-red-heels-piano-ver.ogg",
+      "duration": 87.3,
+      "bytes": 1363308,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/red-heels-piano-ver",
+      "author": "TAD",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "fun",
+        "jazz",
+        "piano",
+        "violin"
+      ],
+      "sha256": "0e2a68b9f585ee7715615e28d1f9b19083ec54466fffcc70570c6df4cab5580c"
+    },
+    {
+      "id": "catchy-rhythm-factory",
+      "name": "Catchy: Rhythm Factory",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-rhythm-factory.ogg",
+      "duration": 180.0,
+      "bytes": 2914748,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/rhythm-factory",
+      "author": "Zane Little Music",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "vgm",
+        "funky",
+        "energetic",
+        "upbeat",
+        "happy",
+        "fun"
+      ],
+      "sha256": "1ff10a9259ff49e7fd2ec032f5add92ec9f5b0e839774bda0708dfbed19aafa8"
     },
     {
       "id": "catchy-rhythm-garden",
@@ -479,7 +1481,63 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/rhythm-garden",
       "author": "congusbongus",
-      "sha256": "c8ae2ad950e384ea1fcfb1bdeb19c05196c21643183603303f52075aa742e0ea"
+      "sha256": "c8ae2ad950e384ea1fcfb1bdeb19c05196c21643183603303f52075aa742e0ea",
+      "style": "Catchy",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa"
+      ]
+    },
+    {
+      "id": "catchy-rock-theme",
+      "name": "Catchy: Rock theme",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-rock-theme.ogg",
+      "duration": 67.6,
+      "bytes": 1037984,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/rock-theme",
+      "author": "obscure music",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "media",
+        "rock",
+        "instrumental"
+      ],
+      "sha256": "ab654868cc32e7873be731327894199b2921769f7cfc8b195ee482414d9dc492"
+    },
+    {
+      "id": "catchy-summers",
+      "name": "Catchy: Summers",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-summers.ogg",
+      "duration": 174.5,
+      "bytes": 2727093,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/summers",
+      "author": "symphony",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa",
+        "electronic",
+        "cheerful",
+        "happy",
+        "peaceful",
+        "town theme",
+        "fair"
+      ],
+      "sha256": "30a4f94407d83f049207976ab025158670c580e988b5b94757c5e50d82f392a3"
     },
     {
       "id": "catchy-sunflower-valley",
@@ -491,7 +1549,145 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/sunflower-valley",
       "author": "isaiah658",
-      "sha256": "1c2ec3b2e51c9b3597bf6bcd00cfa24f84441db3cfae16da5c08525d1fdfc8a1"
+      "sha256": "1c2ec3b2e51c9b3597bf6bcd00cfa24f84441db3cfae16da5c08525d1fdfc8a1",
+      "style": "Catchy",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "longa"
+      ]
+    },
+    {
+      "id": "catchy-unchained-destiny-rock",
+      "name": "Catchy: Unchained Destiny [Rock]",
+      "category": "Music",
+      "style": "Catchy",
+      "file": "catchy-unchained-destiny-rock.ogg",
+      "duration": 54.5,
+      "bytes": 845734,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/unchained-destiny-rock",
+      "author": "nene",
+      "tags": [
+        "cativante",
+        "animada",
+        "alegre",
+        "dançante",
+        "curta",
+        "rock",
+        "strings",
+        "drums",
+        "bass",
+        "guitars",
+        "loop"
+      ],
+      "sha256": "237e3e65018a06e5bd5cd0a076b17cd39415c8d65a0238f013d0222ec1f8bbed"
+    },
+    {
+      "id": "electronic-200-production",
+      "name": "Electronic: 200% Production",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-200-production.ogg",
+      "duration": 138.2,
+      "bytes": 2325898,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/200-production",
+      "author": "section31",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "futuristic",
+        "sci-fi",
+        "fantasy",
+        "rpg",
+        "electronic",
+        "beats"
+      ],
+      "sha256": "30b19923fa0c0a4fdc864ad951b5e71070a2c93053415c21018053ff4ee1de21"
+    },
+    {
+      "id": "electronic-black-diamond",
+      "name": "Electronic: Black Diamond",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-black-diamond.ogg",
+      "duration": 180.0,
+      "bytes": 2916761,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/black-diamond",
+      "author": "Joth",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "challenge",
+        "ice is nice",
+        "loop",
+        "dnb",
+        "drum and bass",
+        "liquid"
+      ],
+      "sha256": "5481041d65cb8ba3dfe9c2fe3b15321236d07152df5f979cefa9496a426aa5c6"
+    },
+    {
+      "id": "electronic-chase",
+      "name": "Electronic: Chase",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-chase.ogg",
+      "duration": 153.8,
+      "bytes": 2202150,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/chase-2",
+      "author": "Adiutorium",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "chase",
+        "futuristic",
+        "future",
+        "sci fi",
+        "modern",
+        "city"
+      ],
+      "sha256": "ff21b482b0a28c10e701663488ae268830af25763df560be71f4186075420041"
+    },
+    {
+      "id": "electronic-city-loop",
+      "name": "Electronic: City Loop",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-city-loop.ogg",
+      "duration": 56.5,
+      "bytes": 846549,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/city-loop-0",
+      "author": "wipics",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "curta",
+        "city",
+        "loop",
+        "upbeat",
+        "night",
+        "synths",
+        "drums"
+      ],
+      "sha256": "8ef6a606be0a0818cc6b874ac1fe2d712b40e725978c68dcb9396b0603157248"
     },
     {
       "id": "electronic-cyberpunk-moonlight-sonata",
@@ -503,7 +1699,90 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/cyberpunk-moonlight-sonata",
       "author": "Joth",
-      "sha256": "37a37a94cc5c4e1748c72ee06db7da0a2ba11fe25208cbeccd9aa78134f87174"
+      "sha256": "37a37a94cc5c4e1748c72ee06db7da0a2ba11fe25208cbeccd9aa78134f87174",
+      "style": "Electronic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "media"
+      ]
+    },
+    {
+      "id": "electronic-eastern-arctic-dubstep",
+      "name": "Electronic: Eastern Arctic Dubstep",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-eastern-arctic-dubstep.ogg",
+      "duration": 154.0,
+      "bytes": 2461364,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/eastern-arctic-dubstep",
+      "author": "VishwaJai",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "dubstep",
+        "eastern",
+        "egyptian",
+        "mysterious",
+        "mellow",
+        "cool"
+      ],
+      "sha256": "8dceba5faa1246d7e369ed0732bfe659a4878af95d8e46858b30cb942bbafc66"
+    },
+    {
+      "id": "electronic-hyper-ultra-racing",
+      "name": "Electronic: Hyper Ultra-Racing",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-hyper-ultra-racing.ogg",
+      "duration": 34.9,
+      "bytes": 563110,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/hyper-ultra-racing",
+      "author": "cynicmusic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "curta",
+        "racing",
+        "fast",
+        "energy",
+        "drum and bass",
+        "cinematic",
+        "movie"
+      ],
+      "sha256": "027c2b0c4c44bd71f94134661cf52860fb31c7f0a4a7e6614931fd17f7c625f1"
+    },
+    {
+      "id": "electronic-hypnotic-chill-extended-4-minute-mix",
+      "name": "Electronic: Hypnotic Chill",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-hypnotic-chill-extended-4-minute-mix.ogg",
+      "duration": 153.0,
+      "bytes": 2611020,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/hypnotic-chill-extended-4-minute-mix",
+      "author": "cynicmusic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "trance",
+        "drum and bass",
+        "hypnotic"
+      ],
+      "sha256": "d877882a0d3d91c8bd584cdd735980ff3e4e0fb379d14918bab110649c155e0f"
     },
     {
       "id": "electronic-let-the-games-begin",
@@ -515,7 +1794,41 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/let-the-games-begin-0",
       "author": "section31",
-      "sha256": "17099e8ca685413110aa1e5db220591c8be2993689b9a1c61b8c861238fbbb35"
+      "sha256": "17099e8ca685413110aa1e5db220591c8be2993689b9a1c61b8c861238fbbb35",
+      "style": "Electronic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa"
+      ]
+    },
+    {
+      "id": "electronic-liquid-flame",
+      "name": "Electronic: Liquid Flame",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-liquid-flame.ogg",
+      "duration": 154.0,
+      "bytes": 2493592,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/liquid-flame",
+      "author": "Of Far Different Nature",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "electro house",
+        "racing game",
+        "flying",
+        "deep house",
+        "chillout",
+        "electronic"
+      ],
+      "sha256": "16a1ff8d68d184b4db277463dd9a2d4364e44d7f6055bb6b0c01f82616dc89e1"
     },
     {
       "id": "electronic-magic-space",
@@ -527,7 +1840,37 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/magic-space",
       "author": "CodeManu",
-      "sha256": "1bd710d4e62cc309851c0f9463c513690d2f240cb063c24d26d81c84331d6b74"
+      "sha256": "1bd710d4e62cc309851c0f9463c513690d2f240cb063c24d26d81c84331d6b74",
+      "style": "Electronic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "curta"
+      ]
+    },
+    {
+      "id": "electronic-mythica",
+      "name": "Electronic: Mythica",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-mythica.ogg",
+      "duration": 180.0,
+      "bytes": 2574736,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/mythica",
+      "author": "congusbongus",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "instrumental",
+        "electronic"
+      ],
+      "sha256": "9806524ef12631695e62469caba01a764a06c5dc59ecc7924f51d52b6b92178a"
     },
     {
       "id": "electronic-night-prowler",
@@ -539,7 +1882,116 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/night-prowler",
       "author": "section31",
-      "sha256": "ec4abbd18022c60ca11cad2f0f50055c7f156ff352aeb70684de8682683863e2"
+      "sha256": "ec4abbd18022c60ca11cad2f0f50055c7f156ff352aeb70684de8682683863e2",
+      "style": "Electronic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa"
+      ]
+    },
+    {
+      "id": "electronic-party-sector",
+      "name": "Electronic: Party Sector",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-party-sector.ogg",
+      "duration": 96.1,
+      "bytes": 1520320,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/party-sector",
+      "author": "Joth",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "media",
+        "loop",
+        "dance",
+        "space"
+      ],
+      "sha256": "9aba90122f52362095eb2aa64e32534a9cb09382e83d254f55b27f93c6739342"
+    },
+    {
+      "id": "electronic-robotic-city",
+      "name": "Electronic: Robotic City",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-robotic-city.ogg",
+      "duration": 180.0,
+      "bytes": 2550072,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/robotic-city",
+      "author": "section31",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "futuristic",
+        "sci-fi",
+        "fantasy",
+        "rpg",
+        "electronic",
+        "beats"
+      ],
+      "sha256": "56777c58ac684616bca34a31b377c806ea4c29a990806784785f28665ea71143"
+    },
+    {
+      "id": "electronic-sewer-nightclub",
+      "name": "Electronic: Sewer Nightclub",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-sewer-nightclub.ogg",
+      "duration": 139.7,
+      "bytes": 1714709,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/sewer-nightclub",
+      "author": "section31",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "futuristic",
+        "sci-fi",
+        "fantasy",
+        "rpg",
+        "electronic",
+        "beats"
+      ],
+      "sha256": "aec343ef663251efac5011a56298553339fe3a036906ae7d2314016ee7352cef"
+    },
+    {
+      "id": "electronic-space-music",
+      "name": "Electronic: Space Music",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-space-music.ogg",
+      "duration": 35.0,
+      "bytes": 558359,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/space-music",
+      "author": "mrpoly",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "curta",
+        "space",
+        "electric",
+        "techno",
+        "fast",
+        "fantasy",
+        "modern"
+      ],
+      "sha256": "c7f0f5fc161398092ac910ddaa1210f4b1be46b7f4450899608c1b85f341c74b"
     },
     {
       "id": "electronic-synth-wave",
@@ -551,7 +2003,119 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/synth-wave",
       "author": "Pro Sensory",
-      "sha256": "190afc90e0a315f7fae76e1c09565e9880793d750cf3d1ebc9b299df2f2f4505"
+      "sha256": "190afc90e0a315f7fae76e1c09565e9880793d750cf3d1ebc9b299df2f2f4505",
+      "style": "Electronic",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa"
+      ]
+    },
+    {
+      "id": "electronic-techno-geek",
+      "name": "Electronic: tEcHNo gEeK",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-techno-geek.ogg",
+      "duration": 84.1,
+      "bytes": 1337282,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/techno-geek",
+      "author": "mrpoly",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "media",
+        "techno",
+        "space",
+        "bass",
+        "groove",
+        "beats",
+        "action"
+      ],
+      "sha256": "13131601cf39e75385d979b1ee90fece8d7119f7272473486e3dc91e0ef303e7"
+    },
+    {
+      "id": "electronic-the-gears-of-progress",
+      "name": "Electronic: The Gears of Progress",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-the-gears-of-progress.ogg",
+      "duration": 174.3,
+      "bytes": 2532041,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/the-gears-of-progress",
+      "author": "section31",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "futuristic",
+        "sci-fi",
+        "fantasy",
+        "rpg",
+        "electronic",
+        "beats"
+      ],
+      "sha256": "858a5c9aed56e0d8e4cedfb8cf8ea0f1578392ce2c16b83b39f213904be64359"
+    },
+    {
+      "id": "electronic-tower-defense-theme",
+      "name": "Electronic: Tower Defense Theme",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-tower-defense-theme.ogg",
+      "duration": 154.0,
+      "bytes": 2463639,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/tower-defense-theme",
+      "author": "DST",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "tower",
+        "defense",
+        "techno",
+        "mellow",
+        "loop",
+        "action"
+      ],
+      "sha256": "6726bfc2561397d5d577004531cf792c774ffe1bde4aca3ed62d0b1780c3feac"
+    },
+    {
+      "id": "electronic-winning-the-race",
+      "name": "Electronic: Winning the Race",
+      "category": "Music",
+      "style": "Electronic",
+      "file": "electronic-winning-the-race.ogg",
+      "duration": 139.1,
+      "bytes": 1908475,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/winning-the-race",
+      "author": "section31",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "batida",
+        "synth",
+        "longa",
+        "futuristic",
+        "sci-fi",
+        "fantasy",
+        "rpg",
+        "electronic",
+        "beats"
+      ],
+      "sha256": "5a48a215a802ec9c7d5e90ef6b242f72bc73c9a2fba37dcf3d4a27387e44e2f5"
     },
     {
       "id": "epic-a-legend-will-rise",
@@ -563,7 +2127,94 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/a-legend-will-rise-orchestral",
       "author": "CodeManu",
-      "sha256": "1c53bdf68a41e99e3d555ecbd36804f9773a68121ff84d425ee3c3d58163e8e4"
+      "sha256": "1c53bdf68a41e99e3d555ecbd36804f9773a68121ff84d425ee3c3d58163e8e4",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media"
+      ]
+    },
+    {
+      "id": "epic-adventure-time",
+      "name": "Epic: Adventure Time",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-adventure-time.ogg",
+      "duration": 86.1,
+      "bytes": 1138651,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/adventure-time",
+      "author": "Scribe",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "action",
+        "puzzle",
+        "rpg",
+        "fantasy",
+        "battle",
+        "instrumental"
+      ],
+      "sha256": "6910bfb1e8af793542feb785c2f787b98f4f373da184fd7b9d17b39335fb4902"
+    },
+    {
+      "id": "epic-awake-megawall-10",
+      "name": "Epic: Awake! (Megawall-10)",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-awake-megawall-10.ogg",
+      "duration": 57.4,
+      "bytes": 948364,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/awake-megawall-10",
+      "author": "cynicmusic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "breakbeats",
+        "trance",
+        "intense",
+        "battle",
+        "fun",
+        "exciting"
+      ],
+      "sha256": "67bcd2ad028dcace36c6d242276cf915fa69e760bb2c5f960b5b93052a58a0eb"
+    },
+    {
+      "id": "epic-battle-theme",
+      "name": "Epic: Battle Theme",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-battle-theme.ogg",
+      "duration": 98.2,
+      "bytes": 1438492,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/battle-theme-0",
+      "author": "Wolfgang_",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "battle",
+        "tension",
+        "orchestral"
+      ],
+      "sha256": "98a59893cf3860895a6cf8d9e0f33fc02ffa5dd74e9bf7ea8b5997409ef16ab3"
     },
     {
       "id": "epic-battle-theme-a",
@@ -575,7 +2226,276 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/battle-theme-a",
       "author": "cynicmusic",
-      "sha256": "b6085ded3b5629d851eabde43a820059b1516fb035c23632b9b73d2bb757b8ba"
+      "sha256": "b6085ded3b5629d851eabde43a820059b1516fb035c23632b9b73d2bb757b8ba",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media"
+      ]
+    },
+    {
+      "id": "epic-battle-theme-b-for-rpg",
+      "name": "Epic: Battle Theme B for RPG",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-battle-theme-b-for-rpg.ogg",
+      "duration": 66.0,
+      "bytes": 974976,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/battle-theme-b-for-rpg",
+      "author": "cynicmusic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "rpg",
+        "battle",
+        "epic",
+        "war",
+        "action",
+        "fight"
+      ],
+      "sha256": "dcb3476bd0be46f8bb53d163a90e26417b89ee9f5c00a0253c8762cb22af2fab"
+    },
+    {
+      "id": "epic-boss-battle-music",
+      "name": "Epic: Boss Battle Music",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-boss-battle-music.ogg",
+      "duration": 35.0,
+      "bytes": 542230,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/boss-battle-music",
+      "author": "SubspaceAudio",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "orchestral",
+        "epic",
+        "boss battle"
+      ],
+      "sha256": "8b7f0de7f714dcf4dca6f5b658b9fd646133a4e7025aff4acd3b410beba2c677"
+    },
+    {
+      "id": "epic-boss-battle-theme",
+      "name": "Epic: Boss Battle Theme",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-boss-battle-theme.ogg",
+      "duration": 114.3,
+      "bytes": 1916019,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/boss-battle-theme",
+      "author": "CleytonKauffman",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "battle",
+        "fight",
+        "rpg",
+        "action",
+        "rock",
+        "vgm"
+      ],
+      "sha256": "17d6f9901d0668d2f5f099d61f552772f2c34ca919b98be6e1e67a98f74000b8"
+    },
+    {
+      "id": "epic-cynic-battle-loop",
+      "name": "Epic: Cynic Battle Loop",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-cynic-battle-loop.ogg",
+      "duration": 92.1,
+      "bytes": 1455049,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/cynic-battle-loop",
+      "author": "Ferk",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "rpg",
+        "battle",
+        "epic",
+        "war",
+        "action",
+        "fight"
+      ],
+      "sha256": "903a9c99cc9fbec19d087c25143271ddcd762697a6a60b12d1faaeeb2f743331"
+    },
+    {
+      "id": "epic-determination",
+      "name": "Epic: Determination",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-determination.ogg",
+      "duration": 47.0,
+      "bytes": 685796,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/determination",
+      "author": "artisticdude",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "determined",
+        "action",
+        "fantasy",
+        "modern"
+      ],
+      "sha256": "bc95d726b422c7ecfc0eaa2b76dcd2fd2d210fc098440088db0003dd25fcc2c2"
+    },
+    {
+      "id": "epic-determined-pursuit",
+      "name": "Epic: Determined Pursuit",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-determined-pursuit.ogg",
+      "duration": 29.4,
+      "bytes": 452059,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/determined-pursuit-epic-orchestra-loop",
+      "author": "Emma_MA",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "boss",
+        "battle",
+        "fight"
+      ],
+      "sha256": "e04c6ab36ea6ae21f2372bc6f36ff6f41ccabc118b9361ce3049b011bda1b85a"
+    },
+    {
+      "id": "epic-dramatic-boss-encounter",
+      "name": "Epic: Dramatic Boss Encounter",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-dramatic-boss-encounter.ogg",
+      "duration": 29.4,
+      "bytes": 485261,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/dramatic-boss-encounter",
+      "author": "cynicmusic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "rpg",
+        "battle",
+        "epic",
+        "war",
+        "action",
+        "fight"
+      ],
+      "sha256": "ee245cba68d273426666d342e0fa25499274e6271d2380f64e7323cf150d7e4e"
+    },
+    {
+      "id": "epic-fast-fight-battle-music",
+      "name": "Epic: Fast fight / battle music",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-fast-fight-battle-music.ogg",
+      "duration": 26.6,
+      "bytes": 423789,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/fast-fight-battle-music",
+      "author": "Bonsaiheldin",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "action",
+        "boss",
+        "fast",
+        "fight",
+        "battle",
+        "space"
+      ],
+      "sha256": "3e9b95c05944d1ed7c5f386a20c5230d00e1c8c5c7fdaa105cdb52aa5a3c626a"
+    },
+    {
+      "id": "epic-jrpg-epic-rock-battle-theme-1",
+      "name": "Epic: JRPG Epic Rock Battle Theme #1",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-jrpg-epic-rock-battle-theme-1.ogg",
+      "duration": 115.3,
+      "bytes": 1817959,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/jrpg-epic-rock-battle-theme-1",
+      "author": "HydroGene",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "jrpg",
+        "epic",
+        "battle",
+        "battle theme",
+        "boss",
+        "rock"
+      ],
+      "sha256": "39f66c24297083d02d6f34e5bd6b05a13fa71ae1c2a12ab4f858cee832cd3b00"
+    },
+    {
+      "id": "epic-laments-of-the-war",
+      "name": "Epic: Laments of the War",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-laments-of-the-war.ogg",
+      "duration": 54.0,
+      "bytes": 868286,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/laments-of-the-war",
+      "author": "Cethiel",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "orchestral",
+        "war",
+        "choirs",
+        "drums"
+      ],
+      "sha256": "969760df5b52cda5666ec532207e2cd52e10dd0c038f4953828163c4b4fcd738"
     },
     {
       "id": "epic-main-menu-theme",
@@ -587,7 +2507,16 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/epic-main-menu-theme-loop",
       "author": "CleytonKauffman",
-      "sha256": "06ef5195599a3f6348c6591a8f58faedd3a2a347479b7d24daa2c23c1c8191ac"
+      "sha256": "06ef5195599a3f6348c6591a8f58faedd3a2a347479b7d24daa2c23c1c8191ac",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta"
+      ]
     },
     {
       "id": "epic-production-intro",
@@ -599,7 +2528,70 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/production-theme-intro-epic-orchestra",
       "author": "nene",
-      "sha256": "b401b69a8e6e573947e8313719d8c8a70240653aeff73140e6fdd8d306278cbd"
+      "sha256": "b401b69a8e6e573947e8313719d8c8a70240653aeff73140e6fdd8d306278cbd",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta"
+      ]
+    },
+    {
+      "id": "epic-rpg-battle-theme-ii",
+      "name": "Epic: RPG Battle Theme II",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-rpg-battle-theme-ii.ogg",
+      "duration": 70.3,
+      "bytes": 862026,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/rpg-battle-theme-ii",
+      "author": "CleytonKauffman",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "battle",
+        "adventure",
+        "power metal",
+        "fight",
+        "rpg",
+        "action"
+      ],
+      "sha256": "429931c2c81dcaf17c4fb03afc8dd899636f0152161840c086ce5d28c25f0f25"
+    },
+    {
+      "id": "epic-the-field-of-dreams",
+      "name": "Epic: The Field Of Dreams",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-the-field-of-dreams.ogg",
+      "duration": 83.8,
+      "bytes": 1371309,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/the-field-of-dreams",
+      "author": "pauliuw",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "media",
+        "background",
+        "instrumental",
+        "cinematic",
+        "rpg",
+        "fantasy",
+        "other"
+      ],
+      "sha256": "d6c51bb3c4175c067fc2f7a7ad04537c42bb087bfea469b5bf442cd88e755339"
     },
     {
       "id": "epic-the-hope",
@@ -611,7 +2603,43 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/the-hope",
       "author": "TAD",
-      "sha256": "e3184f06dcfe5eb8d65e85ecd81e246bf84aff586d3f6c60b6a7290daff6acee"
+      "sha256": "e3184f06dcfe5eb8d65e85ecd81e246bf84aff586d3f6c60b6a7290daff6acee",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "longa"
+      ]
+    },
+    {
+      "id": "epic-the-rush",
+      "name": "Epic: The Rush",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-the-rush.ogg",
+      "duration": 139.0,
+      "bytes": 2289312,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/the-rush",
+      "author": "tebruno99",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "longa",
+        "countdown",
+        "epic",
+        "electronic",
+        "critical",
+        "sci-fi",
+        "showdown"
+      ],
+      "sha256": "97c5cdbabdc077194597e85ed6de4d8beec6ac8b4cb49392ac8def427761a826"
     },
     {
       "id": "epic-trailer",
@@ -623,7 +2651,91 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/generic-trailer-music",
       "author": "Emma_MA",
-      "sha256": "68876dd32c72914480d74b5cc283022f6eea13c4ce535f26f6a0b7b9f7ae82b4"
+      "sha256": "68876dd32c72914480d74b5cc283022f6eea13c4ce535f26f6a0b7b9f7ae82b4",
+      "style": "Epic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "longa"
+      ]
+    },
+    {
+      "id": "epic-victory-theme-for-rpg",
+      "name": "Epic: Victory Theme for RPG",
+      "category": "Music",
+      "style": "Epic",
+      "file": "epic-victory-theme-for-rpg.ogg",
+      "duration": 56.7,
+      "bytes": 854901,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/victory-theme-for-rpg",
+      "author": "cynicmusic",
+      "tags": [
+        "epica",
+        "épica",
+        "trailer",
+        "acao",
+        "ação",
+        "curta",
+        "victory",
+        "win",
+        "stats",
+        "rpg",
+        "battle",
+        "epic"
+      ],
+      "sha256": "9586d8130a3aea4143c04879f34d3cb35b218614079de7aed864b6c56c705dbf"
+    },
+    {
+      "id": "inspiring-a-new-day",
+      "name": "Inspiring: A New Day",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-a-new-day.ogg",
+      "duration": 88.7,
+      "bytes": 1365052,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/a-new-day",
+      "author": "SpiderDave",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "adventure",
+        "happy"
+      ],
+      "sha256": "0a7dd18cae03d62833ec00e41122ac0fa592ff5719d70628b2431778008d8cd7"
+    },
+    {
+      "id": "inspiring-a-new-town-rpg-theme",
+      "name": "Inspiring: A New Town (RPG Theme)",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-a-new-town-rpg-theme.ogg",
+      "duration": 62.3,
+      "bytes": 804633,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/a-new-town-rpg-theme",
+      "author": "cynicmusic",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "rpg",
+        "town",
+        "ethereal",
+        "magical",
+        "discovery",
+        "enchanting"
+      ],
+      "sha256": "e9f324c5e97a2251311281518554065558397af02ec3629700453ab5a27c02ba"
     },
     {
       "id": "inspiring-another-august",
@@ -635,7 +2747,15 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/another-august",
       "author": "cynicmusic",
-      "sha256": "8905384e06eaa8d5e5bd7a3bbe8516ff6211ee64340bbdf402a1f3abf984611e"
+      "sha256": "8905384e06eaa8d5e5bd7a3bbe8516ff6211ee64340bbdf402a1f3abf984611e",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa"
+      ]
     },
     {
       "id": "inspiring-brave-journey",
@@ -647,7 +2767,93 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/brave-journey",
       "author": "SterlingRay",
-      "sha256": "a7165106823f1198acac64f26f26349d2467473b5cf728d4d5ce33f9ff37e458"
+      "sha256": "a7165106823f1198acac64f26f26349d2467473b5cf728d4d5ce33f9ff37e458",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa"
+      ]
+    },
+    {
+      "id": "inspiring-bravery-beats",
+      "name": "Inspiring: Bravery Beats",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-bravery-beats.ogg",
+      "duration": 90.7,
+      "bytes": 1396863,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bravery-beats",
+      "author": "MintoDog",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "electric guitar",
+        "uplifting",
+        "loopable",
+        "exciting",
+        "powerful",
+        "positive"
+      ],
+      "sha256": "69938b8e2cf1c4f4d99f784e76320a4a9a142f1452b6beee7368bce2c48ce022"
+    },
+    {
+      "id": "inspiring-bravery-knight",
+      "name": "Inspiring: Bravery Knight",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-bravery-knight.ogg",
+      "duration": 107.0,
+      "bytes": 1660136,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bravery-knight",
+      "author": "MintoDog",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "electric guitar",
+        "strings",
+        "uplifting",
+        "loopable",
+        "exciting",
+        "powerful"
+      ],
+      "sha256": "9faba58210663b65d8c7793f4be8651c897fb8fc286788732083ca87e967556d"
+    },
+    {
+      "id": "inspiring-bravery-run",
+      "name": "Inspiring: Bravery Run",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-bravery-run.ogg",
+      "duration": 111.6,
+      "bytes": 1761598,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bravery-run",
+      "author": "MintoDog",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "electric guitar",
+        "synth",
+        "uplifting",
+        "loopable",
+        "exciting",
+        "powerful"
+      ],
+      "sha256": "d724e1518d2397191907d56db25d55fef020d1ecfac81bd7f53d2ed65d7ada51"
     },
     {
       "id": "inspiring-daylight-stinger",
@@ -659,7 +2865,212 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/daylight-stinger",
       "author": "SterlingRay",
-      "sha256": "876d510cb2ff4bc40a8ba128f463a3427114d0e99eea1c778cd8088fd129b127"
+      "sha256": "876d510cb2ff4bc40a8ba128f463a3427114d0e99eea1c778cd8088fd129b127",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta"
+      ]
+    },
+    {
+      "id": "inspiring-end-credits-theme",
+      "name": "Inspiring: End Credits Theme",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-end-credits-theme.ogg",
+      "duration": 92.3,
+      "bytes": 1515161,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/end-credits-theme",
+      "author": "CleytonKauffman",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "retro",
+        "credits",
+        "end",
+        "rpg",
+        "adventure",
+        "sadness"
+      ],
+      "sha256": "7b1f583ddb51ef01265f0d391f33c6b8d41a44db7d7775d06076422b215d8c94"
+    },
+    {
+      "id": "inspiring-gem-kings-gallery",
+      "name": "Inspiring: Gem Kings gallery",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-gem-kings-gallery.ogg",
+      "duration": 71.5,
+      "bytes": 1015838,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/gem-kings-gallery",
+      "author": "Bobjt",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "character",
+        "theme",
+        "adventure",
+        "overworld",
+        "cloister",
+        "level"
+      ],
+      "sha256": "5930366e955dc8754c6b17e55a67cabf23be7875ca3ced92f2d2fad8d73a375f"
+    },
+    {
+      "id": "inspiring-happy-end-music",
+      "name": "Inspiring: happy end music",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-happy-end-music.ogg",
+      "duration": 36.0,
+      "bytes": 546812,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/happy-end-music",
+      "author": "Igor Gundarev",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "happy",
+        "journey",
+        "rpg"
+      ],
+      "sha256": "4d40bbbd62c0f0f5b2543af2eb2e7bc11c52f2c8fb37e621a35bce6158525bdc"
+    },
+    {
+      "id": "inspiring-i-m-misbehaving",
+      "name": "Inspiring: I'm Misbehaving",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-i-m-misbehaving.ogg",
+      "duration": 35.0,
+      "bytes": 606585,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/im-misbehaving",
+      "author": "Pro Sensory",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "adventure",
+        "rpg",
+        "elevator",
+        "gypsy",
+        "jazz"
+      ],
+      "sha256": "d2ea7f8b7d08a1f9c6499d27c9f901d52104e1c21e8ada0f9c172027af4fe2b4"
+    },
+    {
+      "id": "inspiring-jrpg2-piano",
+      "name": "Inspiring: JRPG2 Piano",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-jrpg2-piano.ogg",
+      "duration": 32.1,
+      "bytes": 267377,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/jrpg2-piano",
+      "author": "Joth",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "loop",
+        "jrpg",
+        "emotional",
+        "piano"
+      ],
+      "sha256": "8e71ba6555948578af2ba3382739b3a79af9a0ecc9b37d457492975dcd9afad8"
+    },
+    {
+      "id": "inspiring-l-orage-et-l-aventure",
+      "name": "Inspiring: L'orage et l'aventure",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-l-orage-et-l-aventure.ogg",
+      "duration": 149.7,
+      "bytes": 2098207,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/lorage-et-laventure",
+      "author": "Loyalty Freak Music",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa",
+        "rain",
+        "guitar",
+        "adventure",
+        "rpg",
+        "role playing game"
+      ],
+      "sha256": "126cfa79d874e02a6d0017c51beb0ab674361668c86ff59d9e0d5f185e7902c8"
+    },
+    {
+      "id": "inspiring-level-complete",
+      "name": "Inspiring: Level Complete!",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-level-complete.ogg",
+      "duration": 34.2,
+      "bytes": 583185,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/level-complete",
+      "author": "Umplix",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "victory",
+        "vocals"
+      ],
+      "sha256": "6403ee732853c48c821712f0645cd6ec82fbbec8dee62f64dfb6e296257725cd"
+    },
+    {
+      "id": "inspiring-medieval-victory-theme",
+      "name": "Inspiring: Medieval: Victory Theme",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-medieval-victory-theme.ogg",
+      "duration": 32.5,
+      "bytes": 452347,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/medieval-victory-theme",
+      "author": "RandomMind",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "medieval",
+        "fantasy",
+        "market",
+        "tavern",
+        "win",
+        "inn"
+      ],
+      "sha256": "cbcd82275249176d6656d27e8fa3355249331ec810363fab2b75d11732767cda"
     },
     {
       "id": "inspiring-motivating-ambience",
@@ -671,7 +3082,63 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/motivating-ambience",
       "author": "Pro Sensory",
-      "sha256": "f861d93e8c03cc971dffe7ef929a3fea20cc6c607e05688cf3f8e0697892b26f"
+      "sha256": "f861d93e8c03cc971dffe7ef929a3fea20cc6c607e05688cf3f8e0697892b26f",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media"
+      ]
+    },
+    {
+      "id": "inspiring-motivation-to-wake-up",
+      "name": "Inspiring: Motivation To Wake Up",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-motivation-to-wake-up.ogg",
+      "duration": 170.0,
+      "bytes": 2649862,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/motivation-to-wake-up",
+      "author": "Pro Sensory",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa",
+        "synth wave",
+        "motivational"
+      ],
+      "sha256": "a378aafde4c5705ca0a8de40e5a446de3b98edf8476a1ca46774607ab4671324"
+    },
+    {
+      "id": "inspiring-pirates-libertaires",
+      "name": "Inspiring: Pirates libertaires",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-pirates-libertaires.ogg",
+      "duration": 150.1,
+      "bytes": 2121965,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/pirates-libertaires",
+      "author": "Loyalty Freak Music",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa",
+        "adventure",
+        "rpg",
+        "role playing game",
+        "sea",
+        "boat",
+        "pirate"
+      ],
+      "sha256": "9de7a0d7ea27771ee8e9742edcdc477dd2efeec42c60079550e78121840df5ca"
     },
     {
       "id": "inspiring-rise-of-the-early-dawn",
@@ -683,7 +3150,41 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/rise-of-the-early-dawn",
       "author": "antonioraymond71",
-      "sha256": "c9f197e8d631a81904899de0f089f22b96d1a7813fcf3d3c053ce05999b9c4aa"
+      "sha256": "c9f197e8d631a81904899de0f089f22b96d1a7813fcf3d3c053ce05999b9c4aa",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media"
+      ]
+    },
+    {
+      "id": "inspiring-summertown",
+      "name": "Inspiring: SummerTown",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-summertown.ogg",
+      "duration": 103.3,
+      "bytes": 1429555,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/summertown",
+      "author": "LushoGames",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "media",
+        "town",
+        "summer",
+        "menu",
+        "rpg",
+        "adventure",
+        "city"
+      ],
+      "sha256": "b5609dbce4c103af1782eb8926419322d0a50649e0f1666599ffb463530a1fa3"
     },
     {
       "id": "inspiring-the-journey-continues",
@@ -695,7 +3196,90 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/the-journey-continues-0",
       "author": "Sterling Ray",
-      "sha256": "6116c247d770b82f1ff5a1b1c0a81546d8f34061260969cfded3df0d6d75cf57"
+      "sha256": "6116c247d770b82f1ff5a1b1c0a81546d8f34061260969cfded3df0d6d75cf57",
+      "style": "Inspiring",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "longa"
+      ]
+    },
+    {
+      "id": "inspiring-triumphant",
+      "name": "Inspiring: Triumphant",
+      "category": "Music",
+      "style": "Inspiring",
+      "file": "inspiring-triumphant.ogg",
+      "duration": 25.6,
+      "bytes": 521629,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/triumphant",
+      "author": "Emma_MA",
+      "tags": [
+        "inspiradora",
+        "motivacional",
+        "esperanca",
+        "emocionante",
+        "curta",
+        "triumphant",
+        "achievement",
+        "celebration"
+      ],
+      "sha256": "cb182d6c06c9e38dffcb853f70b3cc5dea423b169423f444c1819b9aaf7f0a5d"
+    },
+    {
+      "id": "romantic-an-untold-legend",
+      "name": "Romantic: An Untold Legend",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-an-untold-legend.ogg",
+      "duration": 109.1,
+      "bytes": 1638421,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/an-untold-legend",
+      "author": "SkyleTheFrench",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "grand piano",
+        "piano",
+        "musicbox",
+        "music box",
+        "legend",
+        "ogg"
+      ],
+      "sha256": "8869ed3493a1c73d0991d7ac94eaae493b66954d854048492a33b08aa229e169"
+    },
+    {
+      "id": "romantic-bunny-dust",
+      "name": "Romantic: Bunny Dust",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-bunny-dust.ogg",
+      "duration": 74.2,
+      "bytes": 1120096,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bunny-dust",
+      "author": "Kistol",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "piano",
+        "loop",
+        "contemporary",
+        "classical"
+      ],
+      "sha256": "ded456af383c589187a02fe90b9d571d9286b6d62813f7e3cfb1e056abadcd72"
     },
     {
       "id": "romantic-chill",
@@ -707,7 +3291,16 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/retro-tunes",
       "author": "TheFrenchDodo",
-      "sha256": "c8d64a7e521e165e9fb8b02808d6f3b48331724a0401c21261c28e949f956470"
+      "sha256": "c8d64a7e521e165e9fb8b02808d6f3b48331724a0401c21261c28e949f956470",
+      "style": "Romantic",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media"
+      ]
     },
     {
       "id": "romantic-daisy-piano",
@@ -719,7 +3312,141 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/daisy",
       "author": "Kistol",
-      "sha256": "d5d44936d750c4f68ecd8eacac685675b59b95c8f391fe3d0a7aa7ed0761380e"
+      "sha256": "d5d44936d750c4f68ecd8eacac685675b59b95c8f391fe3d0a7aa7ed0761380e",
+      "style": "Romantic",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "longa"
+      ]
+    },
+    {
+      "id": "romantic-first-light-particles-atmospheric",
+      "name": "Romantic: First Light Particles",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-first-light-particles-atmospheric.ogg",
+      "duration": 32.1,
+      "bytes": 443354,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track",
+      "author": "Yoiyami",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "piano",
+        "ambient",
+        "atmosphere",
+        "calm",
+        "emotional",
+        "soft"
+      ],
+      "sha256": "a9fedc7b163e606f8cacffed2f76745b81af9c7c192b4b976793aec0af8d073f"
+    },
+    {
+      "id": "romantic-gem-popper-piano-tune",
+      "name": "Romantic: Gem Popper Piano Tune",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-gem-popper-piano-tune.ogg",
+      "duration": 46.1,
+      "bytes": 607600,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/gem-popper-piano-tune",
+      "author": "Mopz",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "piano",
+        "loop"
+      ],
+      "sha256": "be3596d064fb6bcb454db425fa3a3a1f577eb83fe144b709169cfc8b5dd607ef"
+    },
+    {
+      "id": "romantic-juni",
+      "name": "Romantic: Juni",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-juni.ogg",
+      "duration": 169.0,
+      "bytes": 1981136,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/juni",
+      "author": "Kistol",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "longa",
+        "piano",
+        "contemporary",
+        "classical"
+      ],
+      "sha256": "70573652347e018bcd9d49b0e33944ecf356657ed6a4675f1c8bdeae698cf7e4"
+    },
+    {
+      "id": "romantic-lonely-echoes",
+      "name": "Romantic: Lonely Echoes",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-lonely-echoes.ogg",
+      "duration": 40.1,
+      "bytes": 582944,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/lonely-echoes",
+      "author": "Tsorthan Grove",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "piano",
+        "guitar",
+        "cave",
+        "loop",
+        "flac"
+      ],
+      "sha256": "5d3571dad3add43c36ed73487406f8abe60c54132a1740c7cb5dc9370e7370ee"
+    },
+    {
+      "id": "romantic-long-away-home-remake",
+      "name": "Romantic: Long Away Home (Remake)",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-long-away-home-remake.ogg",
+      "duration": 121.6,
+      "bytes": 1650650,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/long-away-home-remake",
+      "author": "ARoachIFoundOnMyPillow",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "longa",
+        "saxophone",
+        "piano",
+        "electric guitar",
+        "loopable"
+      ],
+      "sha256": "ce672175973f48b32f96caf2073598d88a74a796113e4f2a2e021a5d431fc695"
     },
     {
       "id": "romantic-love-song",
@@ -731,7 +3458,43 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/love-song-instrumental",
       "author": "nene",
-      "sha256": "5dc6542aff5ecec4ef72bfbfad3202f310d36a77772834c2d0caeecdab1822f3"
+      "sha256": "5dc6542aff5ecec4ef72bfbfad3202f310d36a77772834c2d0caeecdab1822f3",
+      "style": "Romantic",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "longa"
+      ]
+    },
+    {
+      "id": "romantic-natures-beauty",
+      "name": "Romantic: Natures Beauty",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-natures-beauty.ogg",
+      "duration": 35.2,
+      "bytes": 671774,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/natures-beauty",
+      "author": "HyperLegend",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "classical",
+        "violin",
+        "guitar",
+        "piano",
+        "nature theme",
+        "natural"
+      ],
+      "sha256": "2b93045a026c5e12ee4f594da49fa3d1157f3390d52bc97ce0a9de3ff00aadfa"
     },
     {
       "id": "romantic-next-to-you",
@@ -743,7 +3506,190 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/next-to-you",
       "author": "Joth",
-      "sha256": "2dde3781e9822c31e731cbb8cb351c3ad8373e3ae8da6c43aa5f0ce3caa204a2"
+      "sha256": "2dde3781e9822c31e731cbb8cb351c3ad8373e3ae8da6c43aa5f0ce3caa204a2",
+      "style": "Romantic",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media"
+      ]
+    },
+    {
+      "id": "romantic-peaceful-3",
+      "name": "Romantic: Peaceful 3",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-peaceful-3.ogg",
+      "duration": 105.7,
+      "bytes": 1026325,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/peaceful-3",
+      "author": "Tozan",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "piano"
+      ],
+      "sha256": "246280d3f86efdda288e543685db3200acecae6a8768b73b8df4944add6e5c64"
+    },
+    {
+      "id": "romantic-piano-drums-positive-melancholy-2-12",
+      "name": "Romantic: Piano & Drums, positive melancholy",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-piano-drums-positive-melancholy-2-12.ogg",
+      "duration": 64.0,
+      "bytes": 763040,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/piano-drums-positive-melancholy-212",
+      "author": "Dizzy Crow",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "piano",
+        "drums",
+        "melancholy",
+        "hopeful",
+        "simple"
+      ],
+      "sha256": "c2d76a983308ba8a223d2ab824f38feee3c0ce1586c7b57e21f1fb828c75526a"
+    },
+    {
+      "id": "romantic-piano-melody",
+      "name": "Romantic: Piano melody",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-piano-melody.ogg",
+      "duration": 54.6,
+      "bytes": 639199,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/piano-melody",
+      "author": "bramd",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "piano",
+        "background",
+        "relaxed"
+      ],
+      "sha256": "5a2062c056a1d19748a62842038bc75dd4b7823f1443ef0a248388254b42c5f3"
+    },
+    {
+      "id": "romantic-school-day-rain-sun-loop",
+      "name": "Romantic: School Day, Rain and Sun",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-school-day-rain-sun-loop.ogg",
+      "duration": 85.4,
+      "bytes": 1368019,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/school-day-rain-sun-loop",
+      "author": "KiluaBoy",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "old",
+        "rpg",
+        "vibes",
+        "piano",
+        "school",
+        "loop"
+      ],
+      "sha256": "af662d8de6a72472c7c03ed27cfe96d8105d9d3cf463b0e376c26f9a95af0bbe"
+    },
+    {
+      "id": "romantic-small-things",
+      "name": "Romantic: Small Things",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-small-things.ogg",
+      "duration": 63.3,
+      "bytes": 834286,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/small-things",
+      "author": "3xBlast",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "piano",
+        "guitar",
+        "bass",
+        "drum",
+        "strings",
+        "sad"
+      ],
+      "sha256": "3cfa707c006feb25f638e84da876e9144a3dcf71581b319f660bdcb604d228ad"
+    },
+    {
+      "id": "romantic-snowfall",
+      "name": "Romantic: Snowfall",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-snowfall.ogg",
+      "duration": 60.8,
+      "bytes": 876920,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/snowfall",
+      "author": "Kistol",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "media",
+        "waltz",
+        "piano",
+        "loop",
+        "loopable"
+      ],
+      "sha256": "df85f1d521ccd66a74edd4a27498782f4b70e01b8960118f937364e696488722"
+    },
+    {
+      "id": "romantic-sunrise",
+      "name": "Romantic: Sunrise",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-sunrise.ogg",
+      "duration": 59.1,
+      "bytes": 605668,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/sunrise",
+      "author": "Sudocolon",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "piano",
+        "loop"
+      ],
+      "sha256": "961f7c5459481c9b3e062227a16e993b2b57c5a9eabdd452f21e50620c174f83"
     },
     {
       "id": "romantic-synthwave-421k",
@@ -755,7 +3701,51 @@
       "license": "CC0-1.0",
       "source": "https://opengameart.org/content/calm-relax-1-synthwave-421k",
       "author": "cynicmusic",
-      "sha256": "45dece85e64dfc50ddd684a4991955720e9a0df303949eb447d76f4fbaebf32b"
+      "sha256": "45dece85e64dfc50ddd684a4991955720e9a0df303949eb447d76f4fbaebf32b",
+      "style": "Romantic",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "longa"
+      ]
+    },
+    {
+      "id": "romantic-to-the-wind",
+      "name": "Romantic: To The Wind",
+      "category": "Music",
+      "style": "Romantic",
+      "file": "romantic-to-the-wind.ogg",
+      "duration": 48.9,
+      "bytes": 777181,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/to-the-wind",
+      "author": "Bobjt",
+      "tags": [
+        "romantica",
+        "romântica",
+        "amor",
+        "piano",
+        "delicada",
+        "curta",
+        "beautiful",
+        "harp",
+        "happy",
+        "character",
+        "theme",
+        "overworld"
+      ],
+      "sha256": "db21bf3d9dd93fd750b11c85ae25af84c2f39b0e3e1b9363a2a6ae11321e2538"
     }
+  ],
+  "styles": [
+    "Electronic",
+    "Calm",
+    "Epic",
+    "Inspiring",
+    "Catchy",
+    "Romantic"
   ]
 }
