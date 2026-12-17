@@ -1,0 +1,19 @@
+name: Copiar modelos de IA
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e publicar os modelos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir m && cd m
+          gh release download models-v1 --repo jub0t/Concat
+          ls -la
+          gh release view models-v1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create models-v1 --repo "$GITHUB_REPOSITORY" --title "Modelos de IA" --notes "Modelos de IA que o Brazuka Creator baixa (legendas, voz, recorte de fundo)."
+          for f in *; do gh release upload models-v1 "$f" --repo "$GITHUB_REPOSITORY" --clobber; done
