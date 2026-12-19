@@ -4,18 +4,18 @@ Todos os arquivos desta pasta são **CC0 1.0 (domínio público)**. Podem ser us
 
 Os efeitos marcados como *Brazuka Creator (synthesised)* foram gerados do zero para este pacote e também são CC0.
 
-Todos foram cortados no silêncio inicial, normalizados a −1 dBFS e convertidos para Ogg Vorbis. Músicas com mais de 3 minutos foram encurtadas para 3 minutos com fade no final; ambientes, para 1 minuto.
+As 163 faixas originais foram cortadas no silêncio inicial, normalizados a −1 dBFS e convertidos para Ogg Vorbis. Músicas com mais de 3 minutos foram encurtadas para 3 minutos com fade no final; ambientes, para 1 minuto.
 
 ## Resumo
 
-163 arquivos no total: 132 músicas e 31 efeitos e ambientes.
+168 entradas no catálogo: 137 músicas e 31 efeitos e ambientes.
 
-- **Eletrônica**: 22 músicas
+- **Eletrônica**: 25 músicas
 - **Calma**: 22 músicas
 - **Épica**: 23 músicas
 - **Inspiradora**: 23 músicas
-- **Cativante**: 21 músicas
-- **Romântica**: 21 músicas
+- **Cativante**: 22 músicas
+- **Romântica**: 22 músicas
 
 ## Lista completa
 
@@ -184,3 +184,18 @@ Todos foram cortados no silêncio inicial, normalizados a −1 dBFS e convertido
 | Music | Romântica | Romantic: Sunrise | `romantic-sunrise.ogg` | 59.1 s | Sudocolon | https://opengameart.org/content/sunrise |
 | Music | Romântica | Romantic: Synthwave Night | `romantic-synthwave-421k.ogg` | 180.0 s | cynicmusic | https://opengameart.org/content/calm-relax-1-synthwave-421k |
 | Music | Romântica | Romantic: To The Wind | `romantic-to-the-wind.ogg` | 48.9 s | Bobjt | https://opengameart.org/content/to-the-wind |
+
+
+## Novas músicas — fontes conferidas em 19/12/2026
+
+Declaração CC0 e ligação para CC0 1.0 Universal verificadas nas páginas de origem. Esta conferência registra a licença declarada pelos autores; não é uma auditoria independente da titularidade de direitos. As novas músicas preservam sua duração original (Joyfully usa a versão em loop oferecida pelo autor) e são disponibilizadas em Ogg Vorbis.
+
+| Música | Autor | Arquivo | Duração | Licença | Fonte |
+|---|---|---|---|---|---|
+| Catchy: Overworld Theme | Louswan | `overworld-theme.ogg` | 33.1 s | CC0-1.0 | https://opengameart.org/content/overworld-theme-0 |
+| Electronic: Joyfully (loop) | MintoDog | `joyfully-loop.ogg` | 93.18 s | CC0-1.0 | https://opengameart.org/content/joyfully |
+| Electronic: Claimed by the Void | vitalezzz | `claimed-by-the-void.ogg` | 195.03 s | CC0-1.0 | https://opengameart.org/content/claimed-by-the-void |
+| Electronic: Fireflies All Over the Sky | Yoiyami | `fireflies-all-over-the-sky.ogg` | 198.0 s | CC0-1.0 | https://opengameart.org/content/fireflies-all-over-the-sky-%E2%80%94-yoiyami-core-breakcore-fusion |
+| Romantic: Starfield Romance | Yoiyami | `starfield-romance.ogg` | 218.96 s | CC0-1.0 | https://opengameart.org/content/starfield-romance-%E2%80%93-cc0-ambient-emotional-space-theme-yoiyami-blue-series-%E2%80%93-no3 |
+
+Termos oficiais: https://creativecommons.org/publicdomain/zero/1.0/ — permite copiar, modificar e distribuir, inclusive comercialmente, sem pedir permissão; não garante direitos de terceiros nem endosso do autor.
