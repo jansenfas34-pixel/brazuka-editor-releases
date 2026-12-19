@@ -3738,6 +3738,101 @@
         "overworld"
       ],
       "sha256": "db21bf3d9dd93fd750b11c85ae25af84c2f39b0e3e1b9363a2a6ae11321e2538"
+    },
+    {
+      "id": "overworld-theme",
+      "name": "Catchy: Overworld Theme",
+      "category": "Music",
+      "file": "overworld-theme.ogg",
+      "duration": 33.1,
+      "bytes": 670636,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/overworld-theme-0",
+      "author": "Louswan",
+      "sha256": "109b50cf3757e59ee8746e180fdb0e57ffc851620d806f813007daae8da4f9a1",
+      "tags": [
+        "chiptune",
+        "8-bit",
+        "alegre",
+        "jogos"
+      ]
+    },
+    {
+      "id": "joyfully-loop",
+      "name": "Electronic: Joyfully (loop)",
+      "category": "Music",
+      "file": "joyfully-loop.ogg",
+      "duration": 93.18,
+      "bytes": 3183759,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/joyfully",
+      "author": "MintoDog",
+      "sha256": "5c9908d348460ddc92ccf9a02dfb70a7659dba214a789d0c440e396ca2cce427",
+      "tags": [
+        "edm",
+        "eletronica",
+        "eletrônica",
+        "alegre",
+        "festa",
+        "loop"
+      ]
+    },
+    {
+      "id": "claimed-by-the-void",
+      "name": "Electronic: Claimed by the Void",
+      "category": "Music",
+      "file": "claimed-by-the-void.ogg",
+      "duration": 195.03,
+      "bytes": 3634733,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/claimed-by-the-void",
+      "author": "vitalezzz",
+      "sha256": "f8cb5341ad4a40b6c6f7403bf8c40376f35bccdfc2e7ba0027928cd0621f50a0",
+      "tags": [
+        "eletronica",
+        "eletrônica",
+        "espaco",
+        "espaço",
+        "ficcao cientifica"
+      ]
+    },
+    {
+      "id": "fireflies-all-over-the-sky",
+      "name": "Electronic: Fireflies All Over the Sky",
+      "category": "Music",
+      "file": "fireflies-all-over-the-sky.ogg",
+      "duration": 198.0,
+      "bytes": 3489761,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/fireflies-all-over-the-sky-%E2%80%94-yoiyami-core-breakcore-fusion",
+      "author": "Yoiyami",
+      "sha256": "c2e8f6f78cd6e1547ddc4948dbc05de57187c03d94a1935281e42c8a85b4a662",
+      "tags": [
+        "breakcore",
+        "experimental",
+        "emocional",
+        "espaco",
+        "espaço"
+      ]
+    },
+    {
+      "id": "starfield-romance",
+      "name": "Romantic: Starfield Romance",
+      "category": "Music",
+      "file": "starfield-romance.ogg",
+      "duration": 218.96,
+      "bytes": 4043330,
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/starfield-romance-%E2%80%93-cc0-ambient-emotional-space-theme-yoiyami-blue-series-%E2%80%93-no3",
+      "author": "Yoiyami",
+      "sha256": "8e3320ae8b06d883255db1348c3f70c038670354c9ed65a16af36b0414d75699",
+      "tags": [
+        "piano",
+        "ambient",
+        "romantica",
+        "romântica",
+        "relaxante"
+      ]
     }
   ],
   "styles": [
